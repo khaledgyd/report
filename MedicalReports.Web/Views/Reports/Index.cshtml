@@ -1,0 +1,23 @@
+﻿@model MedicalReports.Web.Models.ReportFilter
+
+<h2>Medical Reports</h2>
+
+<form method="post">
+
+    <input asp-for="FromDate" type="date" />
+
+    <input asp-for="ToDate" type="date" />
+
+    <input asp-for="Hospital" placeholder="Hospital" />
+
+    <input asp-for="Diagnosis" placeholder="Diagnosis" />
+
+    <input asp-for="Procedure" placeholder="Procedure" />
+
+    <button type="submit">
+
+        Search
+
+    </button>
+
+</form>
